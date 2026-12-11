@@ -66,5 +66,44 @@ Sur la racine du disque (C:\ ; D:\ ; / ; ...), il est conseillé de créer un do
 </footer>
 ```
 
+## Travail à faire pour la séance 2 :
+### Énoncé
+Le gérant de la boulangerie "Le Fournil" vous confie la création de son site. Vous démarrez par la page d'accueil : uniquement la structure, sans aucun style.
+### Consignes
+#### Step 1 : Créer le squelette du projet :
+- Créez le dossier fournil
+- Créer le fichier index.html avec le squelette HTML5 complet
+- Donner pour titre de la page "Le Fournil — Boulangerie artisanale"
+- Créez un header :
+  - Créer un h1 (nom de la boulangerie)
+  - Créer un nav avec trois liens factices (href="#" pour l'instant) :
+    - Accueil, 
+    - La carte, 
+    - Contact.
+- Créer un main :
+  - Créez deux section : 
+    - "Notre savoir-faire" :
+      - h2 
+      - un paragraphe de 2 phrases
+    - "Nos produits phares" :
+      - h2 
+      - trois articles (pour chaque article) :
+        - h3
+        - une phrase
+  - Créez un footer :
+    - Indiquer une adresse fictive
+    - les horaires
+#### Step 2 : Commenter le code :
+- Ajouter des commentaires HTML pour repérer chaque zone.
+#### Step 3 : Vérifier visuellement son code :
+- Ouvrir la page avec Live Server
+- Inspecter la page (F12)
+- Repérer le body et dépliez l'arbre.
+#### Step 4 : Valider son travail :
+- Valider le code sur (validator.w3.org)[validator.w3.org] 
+  - onglet "Validate by direct input"
+
+
+
 
 
