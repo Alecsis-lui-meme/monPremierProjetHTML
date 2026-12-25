@@ -103,7 +103,32 @@ Le gérant de la boulangerie "Le Fournil" vous confie la création de son site. 
 - Valider le code sur (validator.w3.org)[validator.w3.org] 
   - onglet "Validate by direct input"
 
+## Travail à faire pour la séance 3 :
+### Enoncé :
+Complétez le site du Fournil : la navigation devient fonctionnelle et vous créez la page « La carte » avec produits, photos et tarifs.
 
+### Consignes :
+#### Step 1 :
+Dans img/, placez 3 images libres de droits (Unsplash, Pexels), redimensionnées à ~800 px de large.
 
+#### Step 2 :
+Créez carte.html en dupliquant le squelette et le header/footer de index.html.
+
+#### Step 3 :
+Dans les deux pages, transformez la navigation en ul de li contenant des liens vers index.html, carte.html, contact.html.
+
+#### Step 4 :
+Sur index.html :
+- ajoutez une image avec figure/figcaption dans « Notre savoir-faire », et un lien externe vers un site de votre choix s'ouvrant dans un nouvel onglet.
+
+#### Step 5 :
+Sur carte.html : 
+- un h2 « Nos pains », une liste des 3 pains avec leur photo (alt soigné) ;
+- un h2 « Tarifs » avec un tableau (colonnes : Produit, Format, Prix) de 4 lignes minimum et un caption.
+- Ajoutez un lien d'ancre en haut de page « Voir les tarifs » pointant vers l'id du titre « Tarifs ».
+- Vérifiez que tous les liens fonctionnent et que les images s'affichent.
+
+### Pour s'amuser :
+(https://flexboxfroggy.com/#fr)[https://flexboxfroggy.com/#fr]
 
 
