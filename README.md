@@ -129,6 +129,6 @@ Sur carte.html :
 - Vérifiez que tous les liens fonctionnent et que les images s'affichent.
 
 ### Pour s'amuser :
-(https://flexboxfroggy.com/#fr)[https://flexboxfroggy.com/#fr]
+[https://flexboxfroggy.com/#fr](https://flexboxfroggy.com/#fr)
 
 
