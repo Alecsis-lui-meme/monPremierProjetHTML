@@ -109,7 +109,7 @@ Complétez le site du Fournil : la navigation devient fonctionnelle et vous cré
 
 ### Consignes :
 #### Step 1 :
-Dans img/, placez 3 images libres de droits (Unsplash, Pexels), redimensionnées à ~800 px de large.
+Dans img/, placez 3 images libres de droits ([Unsplash](https://unsplash.com/fr), [Pexels](https://www.pexels.com/fr-fr/)), redimensionnées à ~800 px de large.
 
 #### Step 2 :
 Créez carte.html en dupliquant le squelette et le header/footer de index.html.
@@ -119,7 +119,8 @@ Dans les deux pages, transformez la navigation en ul de li contenant des liens v
 
 #### Step 4 :
 Sur index.html :
-- ajoutez une image avec figure/figcaption dans « Notre savoir-faire », et un lien externe vers un site de votre choix s'ouvrant dans un nouvel onglet.
+- ajoutez une image avec figure/figcaption dans « Notre savoir-faire », 
+- ajouter un lien externe vers un site de votre choix s'ouvrant dans un nouvel onglet.
 
 #### Step 5 :
 Sur carte.html : 
@@ -131,4 +132,47 @@ Sur carte.html :
 ### Pour s'amuser :
 [https://flexboxfroggy.com/#fr](https://flexboxfroggy.com/#fr)
 
+## Travail à faire pour la séance 4 :
+### Énoncé :
+Donnez au site du Fournil son identité visuelle : couleurs chaudes, typographie soignée, boîtes bien espacées.
 
+### Consignes :
+#### Step 1 :
+- Créez css/style.css et liez-le aux trois pages.
+- En tête de feuille :
+  - règle box-sizing, 
+  - root avec 4 variables (--creme, --brun, --dore, --texte).
+- Style du body :
+  - font-family sans-serif,
+  - line-height: 1.6,
+  - fond crème,
+  - texte foncé,
+  - marges à 0.
+- Titres :
+  - h1, h2 :
+    - avec une police serif (ex. Georgia),
+    - couleur brune ;
+  - h2 :
+    - avec une bordure basse dorée.
+- Liens :
+  - sans soulignement dans le nav,
+  - couleur qui change au survol (:hover)
+  - couleur qui change au focus clavier (:focus-visible).
+- Créez une classe `.produit` appliquée aux articles :
+  - padding: 1.5rem,
+  - bordure fine,
+  - border-radius,
+  - margin-bottom,
+  - fond blanc.
+- Header :
+  - fond brun,
+  - texte crème,
+  - padding.
+- Footer :
+  - fond foncé,
+  - texte centré.
+#### Step 2 :
+Dans les outils de développement, inspectez un .produit et repérez le schéma du modèle de boîte.
+> [!NOTE]
+> Pour comprendre les tailles en CSS : [Comprendre les tailles pour le CSS](https://codebeautify.org/rem-to-px-converter)
+>
